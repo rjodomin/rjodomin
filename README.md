@@ -72,34 +72,6 @@
 
 ---
 
-## 🚀 What I'm Working On
-
-### 📚 Aula Circular
-
-A collaborative web application featuring a digital library, document management, authentication, role-based permissions, file uploads, version control and automated testing.
-
-**Technologies:** Node.js · Express.js · PostgreSQL · JavaScript · HTML5 · CSS3 · SQL · Git
-
-🔗 [View project on GitHub](https://github.com/danielgomezdefigueroa-code/Aula-Circular)
-
-### 🎬 FRAMEWORK Digital Solutions
-
-A web platform designed to simplify audiovisual production management, including project organization, collaboration, resources and workflows.
-
-**Technologies:** PHP · Symfony · SQL · REST APIs
-
-### 🎵 Personal Portfolio
-
-An interactive, music-inspired portfolio combining web development, visual storytelling and creative design.
-
-**Technologies:** HTML5 · CSS3 · JavaScript · Responsive Design
-
-### 💼 EDUCA360
-
-Currently gaining professional experience as a **Junior Full Stack Developer Intern**, working on real-world web development projects and strengthening my frontend, backend and collaborative development skills.
-
----
-
 ## 🌱 Currently Learning & Exploring
 
 - Advanced full-stack application development
